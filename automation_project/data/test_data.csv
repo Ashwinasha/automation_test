@@ -1,0 +1,10 @@
+first_name,last_name,email,gender,phone,subjects,hobby,picture,address,state,city
+Ashwin,Venu,ashwin@example.com,Male,0771234567,Maths,Sports,valid_image.jpg,123 Demo Street,NCR,Delhi
+John,Doe,john@sample.com,Male,0777654321,English,Reading,valid_image.jpg,456 Sample Ave,NCR,Delhi
+,,invalid_email.com,,123,History,,missing_image.jpg,,,
+Alice,Smith,alice.smith@example.com,Female,abc123,Science,Dancing,valid_image.jpg,789 Wonderland Rd,NCR,Delhi
+Bob,Lee,bob@@example.com,Male,0779876543,Maths,Sports,valid_image.jpg,101 Test Blvd,NCR,Delhi
+Cathy,Ng,cathy@example,Other,0771122334,,Reading,valid_image.jpg,202 Sample St,NCR,Delhi
+David,Kim,david.kim@example.com,Male,077445566,,Sports,valid_image.jpg,303 Demo Ave,NCR,Delhi
+Eve,Park,eve.park@example.com,Female,0779988776,English,,valid_image.jpg,404 Test Lane,NCR,Delhi
+
